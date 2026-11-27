@@ -2,3 +2,39 @@
     margin: 0;
     padding: 0;
 }
+.header{
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+}
+.text{
+    display: flex;
+    gap: 30px;
+}
+.bt1{
+    border: none;
+
+}
+.bt2{
+    border: none;
+    background-color: rgba(139, 172, 62, 1);
+    color: white;
+    border-radius: 100px;
+    padding: 15px 20px;
+}
+.buttons{
+    display: flex;
+    gap: 20px;
+}
+
+@media (max-width:500px){
+    .text, .bt1{
+        display: none;
+    }
+    .header{
+        padding: 20px 20px;
+    }
+}
