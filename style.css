@@ -141,6 +141,119 @@ span{
     margin-top: 30px;
     gap: 20px;
 }
+.section3{
+    max-width: 1200px;
+    margin: auto;
+}
+.box_in_bottom1{
+    background-color: aqua;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 0;
+    padding-left: 20px;
+    padding-right: 95px;
+    align-items: start;
+    border-radius: 17px;
+}
+.box_in_bottom1 h3{
+    font-size: 26px;
+}
+.bottom1{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.section3 h2{
+    font-size: 38px;
+}
+.section3 button{
+   display: flex;
+   margin: auto;
+   margin-top: 50px;
+}
+.col1{
+background-color: rgba(230, 243, 245, 1);
+}
+.col2{
+    background-color: rgba(234, 238, 250, 1);
+}
+.col3{
+    background-color: rgba(249, 238, 243, 1);
+}
+.col4{
+    background-color: rgba(240, 254, 235, 1);
+}
+.col5{
+    background-color: rgba(240, 254, 235, 1);
+}
+.col6{
+    background-color: rgba(243, 247, 217, 1);
+
+}
+.col7{
+    background-color: rgba(234, 238, 250, 1);
+}
+.footer{
+    display: flex;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 150px;
+}
+.left1{
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 30px;
+}
+.center{
+display: flex;
+flex-direction: column;
+gap: 30px;
+
+}
+.icon{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.input{
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+input{
+width: 250px;
+height: 40px;
+border-radius: 8px;
+border: none;
+border: 1px solid black;
+padding-left: 10px;
+}
+.bt5{
+    background-color: rgba(139, 172, 62, 1);
+    border: none;
+    border-radius: 0 8px 8px 0;
+    padding: 14px 10px;
+    position: absolute;
+    right:-1px;
+}
+.right1{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.p{
+text-align: center;
+margin: 20px;
+}
+.menu{
+    display: none;
+}
 @media (max-width:500px){
     .text, .bt1{
         display: none;
@@ -159,9 +272,9 @@ span{
         display: none;
     }
     .box_in_right{
-    position: absolute;
-    right: 80px;
-    bottom:-40px;
+   position:absolute;
+    right: 20px;
+    bottom: 300px;
     }
     .img_in_right{
         width: 200px;
@@ -180,4 +293,26 @@ span{
         margin-top: 50px;
         padding: 0 30px;
     }
+   .box_in_bottom1{
+    margin: auto;
+    padding-right: 250px;
+   }
+   .section3{
+    padding: 0 30px;
+    margin-top: 50px;
+   }
+   .section3 button{
+    display: none;
+   }
+   .left1, .center, .right1, .p{
+    display: none;
+   }
+   .menu{
+    display: block;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    padding:  0 30px;
+    
+   }
 }
