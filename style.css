@@ -58,8 +58,8 @@
     align-items: center;
     border-radius: 18px;
     position: absolute;
-    bottom: 60px;
-    right: 380px;
+    bottom: 40px;
+    right: 300px;
 }
 .left h1{
     font-size: 64px;
@@ -291,7 +291,7 @@ margin: 20px;
     }
     .h1{
         display: block;
-        font-size: 50px;
+        font-size: 40px;
         color:rgba(139, 172, 62, 1) ;
         margin-top: 20px;
         
@@ -325,5 +325,10 @@ margin: 20px;
    .section2 h2, .section3 h2{
     font-size: 30px;
    }
-   
+   .color3, .color4, .color5,.color6{
+    display: none;
+   }
+   .buttons1{
+    display: none;
+   }
 }
