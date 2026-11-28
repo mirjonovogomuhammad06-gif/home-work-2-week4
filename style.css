@@ -78,6 +78,69 @@
 .h1{
     display: none;
 }
+.section2{
+    max-width: 1200px;
+    margin: auto;
+}
+.box_in_bottom{
+    background-color: aqua;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    width: fit-content;
+    padding: 30px 80px;
+ 
+}
+.bottom{
+    display: flex;
+     gap: 15px;
+     position: relative;
+}
+.bt4{
+    background-color: rgba(139, 172, 62, 1);
+    color: white;
+    padding: 10px 15px;
+    border-radius: 100px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border: none;
+
+}
+.section2 h2{
+font-size: 38px;
+margin-bottom: 50px;
+}
+span{
+    color: rgba(139, 172, 62, 1);
+}
+.color1{
+    background-color: rgba(240, 254, 235, 1);
+}
+.color2{
+    background-color: rgba(228, 242, 244, 1);
+    
+}
+.color3{
+    background-color: rgba(234, 238, 250, 1);
+}
+.color4{
+    background-color: rgba(249, 238, 243, 1);
+}
+.color5{
+    background-color: rgba(243, 247, 217, 1);
+}
+.color6{
+    background-color: rgba(240, 254, 235, 1);
+}
+.buttons1{
+    display: flex;
+    justify-content: end;
+    margin-top: 30px;
+    gap: 20px;
+}
 @media (max-width:500px){
     .text, .bt1{
         display: none;
@@ -113,5 +176,8 @@
         margin-top: 20px;
         
     }
-    
+    .section2{
+        margin-top: 50px;
+        padding: 0 30px;
+    }
 }
